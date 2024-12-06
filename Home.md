@@ -1,5 +1,7 @@
-### For instructions/information on actually using the product see:
+### End User Guide:
+For Information on how to actually use see:
 [END USER USAGE](https://github.com/MiguelNietoLopez/HabitLogger/wiki/End-User-Usage)
 
-### For Instructions/Information on Modifying, Reusing, Editing, or simply Understanding the code itself see:
+### Developer Wiki
+For Instructions/Information on Modifying, Reusing, Editing, or simply Understanding the code itself see:
 [DEVELOPER WIKI](https://github.com/MiguelNietoLopez/HabitLogger/wiki/Developer-Wiki)
